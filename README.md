@@ -1,0 +1,1 @@
+# sgh-paradigm.github.io
